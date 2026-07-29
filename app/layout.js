@@ -13,7 +13,8 @@ export const metadata = {
     url: '/', siteName: '酒場たいよう', locale: 'ja_JP', type: 'website'
   },
   twitter: { card: 'summary', title: '酒場たいよう｜下北沢の居酒屋', description: '九州料理・壱岐牛・海鮮、営業時間、予約、アクセスのご案内。' },
-  robots: { index: true, follow: true }
+  robots: { index: true, follow: true },
+  verification: { google: 'ayHXvvh7MAYyEd0yabm5xYrI98qeN_1bfcLkvUPkbrM' }
 };
 
 export default function RootLayout({ children }) {
