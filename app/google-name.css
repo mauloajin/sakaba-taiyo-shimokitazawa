@@ -1,0 +1,7 @@
+/* Preserve the full Google Maps display name across screen sizes. */
+.google-store-title{font-size:clamp(2rem,5.5vw,5rem)!important;line-height:1.35!important;letter-spacing:.035em!important;overflow-wrap:anywhere;word-break:normal;white-space:normal!important;max-width:1100px}
+.google-store-brand{font-size:clamp(1rem,1.5vw,1.35rem)!important;line-height:1.5!important;letter-spacing:.025em!important;white-space:normal!important;overflow-wrap:anywhere;word-break:normal;max-width:min(60vw,760px);text-align:left;writing-mode:horizontal-tb!important}
+header .google-store-brand{flex-shrink:1;min-width:0;display:block!important}
+footer .google-store-brand,.google-store-footer-name{max-width:100%;font-size:clamp(1.05rem,1.8vw,1.6rem)!important;line-height:1.6!important;writing-mode:horizontal-tb!important;overflow-wrap:anywhere}
+.google-store-title small{font-size:inherit}
+@media(max-width:640px){.google-store-title{font-size:clamp(1.8rem,7.6vw,2.7rem)!important}.google-store-brand{max-width:58vw;min-width:0;font-size:1rem!important}header:has(.google-store-brand):not(.hero){height:auto!important;min-height:76px;gap:14px}header .google-store-brand{flex:1 1 50%}.closing h2{overflow-wrap:anywhere}}
